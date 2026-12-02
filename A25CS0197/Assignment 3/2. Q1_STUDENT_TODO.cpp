@@ -1,9 +1,9 @@
 // ============================================================================
 //  //  Question 1 - Doubly Linked List (Pointer-Based)
 //
-//  Name      : ____________________
-//  Matric No : ____________________
-//  Section   : ____________________
+//  Name      : Benjamin Lim Yu Xuan
+//  Matric No : A25CS0197
+//  Section   : 03
 // ============================================================================
 //  RULES:  write code ONLY inside the  // TODO TASK x  sections.
 //          pointer-based only - no STL containers (list, vector, ...).
