@@ -230,7 +230,6 @@ void searchByMatric(Node* head, int targetMatric) {
 
     while (current != nullptr) {
         if (current->matric == targetMatric) {
-            cout << "Student found:\n";
             printNode(current);
             return;
         }
@@ -238,7 +237,7 @@ void searchByMatric(Node* head, int targetMatric) {
         current = current->next;
     }
 
-    cout << "Student not found.\n";
+    cout << "record not found\n";
 }
 
 // ============================================================================
@@ -257,6 +256,6 @@ void destroyList(Node*& head, Node*& tail) {
     head = nullptr;
     tail = nullptr;
 
-    cout << "All nodes deleted.\n";
+    cout << "freeing all nodes...\n";
 }
 
