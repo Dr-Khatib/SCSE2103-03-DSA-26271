@@ -6,7 +6,7 @@ Section: 03
 
 - `Q1_STUDENT_TODO.cpp`: completed Tasks A-F using the supplied template.
 - `Short_Exercises.cpp`: solutions and demonstrations for the coding exercises, including the class version.
-- `Short_Exercises_Answers.pdf`: written answers, pointer traces and explanations for Exercises 1-12.
+- `Short_Exercises_Answers.md`: written answers, pointer traces and explanations for Exercises 1-12.
 
 Compile each program separately with C++11 or later:
 
