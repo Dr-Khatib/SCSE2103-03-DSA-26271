@@ -237,7 +237,7 @@ void searchByMatric(Node* head, int targetMatric) {
         current = current->next;
     }
 
-    cout << "record not found\n";
+    cout << "record not found" << endl;
 }
 
 // ============================================================================
@@ -258,4 +258,3 @@ void destroyList(Node*& head, Node*& tail) {
 
     cout << "freeing all nodes...\n";
 }
-
